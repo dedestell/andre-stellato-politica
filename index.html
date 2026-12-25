@@ -144,12 +144,23 @@
       .sobre p { max-width: 42em; color: var(--ink-soft); }
       .sobre p strong { color: var(--ink); }
       .contato {
-        margin-top: 26px; border: 2px dashed var(--line); border-radius: 14px;
+        margin-top: 26px; border: 1px solid var(--line); border-radius: 14px;
         padding: 22px; background: var(--card);
       }
       .contato h3 { margin: 0 0 8px; font-size: 20px; }
       .contato p { margin: 6px 0; color: var(--ink-soft); }
       .contato .campo { color: var(--ink); font-weight: 600; }
+      .contato .contato-acao { margin: 16px 0 14px; }
+      .botao-whatsapp {
+        width: 100%; max-width: 480px; min-height: 58px; gap: 10px;
+        background: #128c4b; color: #fff; font-size: 17px; border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(18, 140, 75, 0.30);
+      }
+      .botao-whatsapp:hover { background: #0e7a40; }
+      .botao-whatsapp svg { width: 26px; height: 26px; flex: none; fill: currentColor; }
+      .botao-whatsapp .rotulo { text-align: left; line-height: 1.25; }
+      .botao-whatsapp .rotulo small { display: block; font-size: 15px; font-weight: 600; opacity: 0.92; }
+      .contato .email-link { font-weight: 700; overflow-wrap: anywhere; }
 
       /* ---------- Conclusão profissional ---------- */
       .conclusao {
@@ -964,8 +975,13 @@
           <div class="contato">
             <h3>Contato</h3>
             <p>Quer conversar sobre a estratégia e as artes da sua campanha?</p>
-            <p><span class="campo">WhatsApp:</span> [a preencher]</p>
-            <p><span class="campo">E-mail:</span> [a preencher]</p>
+            <p class="contato-acao">
+              <a class="botao botao-whatsapp" href="https://wa.me/5521982978427" target="_blank" rel="noopener" aria-label="Chamar André Stellato no WhatsApp, (21) 98297-8427">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span class="rotulo">Chamar no WhatsApp<small>(21) 98297-8427</small></span>
+              </a>
+            </p>
+            <p><span class="campo">E-mail:</span> <a class="email-link" href="mailto:a.stellato26@gmail.com">a.stellato26@gmail.com</a></p>
             <p>Rio de Janeiro — RJ</p>
           </div>
         </div>
